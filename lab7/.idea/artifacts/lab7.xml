@@ -1,0 +1,9 @@
+<component name="ArtifactManager">
+  <artifact type="exploded-war" name="lab7">
+    <output-path>$PROJECT_DIR$/out/artifacts/lab7</output-path>
+    <root id="root">
+      <element id="module-output" name="lab7" />
+      <element id="file-copy" path="$PROJECT_DIR$/src/main/webapp/index.jsp" />
+    </root>
+  </artifact>
+</component>
